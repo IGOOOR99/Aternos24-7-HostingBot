@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "AWESOMECOOLBOT_95",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
-    "version": "",
+    "ip": "NULLSCAPEIANS.aternos.me",
+    "port": 19412,
+    "version": "26.4",
     "try-creative": false
   },
   "position": {
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "chalol78"
+      "password": "coolskeleton95"
     },
     "anti-afk": {
       "enabled": true,
@@ -31,9 +31,15 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "beep boop i am a bot ignore this message ok",
+        "fef is tuff",
+        "quack is tuff",
+        "papyrus is tuff",
+        "adam is tuff",
+        "i am tuff",
+        "ok",
+        "no",
+        "yes"
       ]
     },
     "chat-log": true,
@@ -79,11 +85,11 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.com/api/webhooks/1582064421801304094/FOCiXxl3fDK7bFU567XO5har66dkSMklB3t6k80ICnDROpny3WwFb4Spch1HXvZ5X0HE",
     "events": {
       "connect": true,
       "disconnect": true,
-      "chat": false
+      "chat": true
     }
   },
   "chat": {
